@@ -35,6 +35,8 @@ Protected Staffroom story content is kept in content-base.md and must not be del
 - docs/reference-analysis.md — authoritative reference geometry and responsive interpretation.
 - docs/content-base.md — protected Staffroom story titles/deks and content that must be preserved.
 
+**Chat-draft colour rule:** Story-related drafts and editorial responses shared in chat must show retained contributor wording in red and newly written editorial wording in black. This is a review-only convention and must never appear on the published website. The mandatory rules are defined in `docs/editorial-content-strategy.md` and `docs/story-management-system.md`.
+
 ## Story expansion stages
 
 Story expansion is deliberately separated from the visual placeholder phase.

@@ -517,6 +517,19 @@ A story is ready for publication only after:
 The shared article route is deliberately gated so placeholder and held stories cannot become public articles before these conditions are met.
 
 
+## Chat-delivered editorial drafts: mandatory source-colour convention
+
+This rule applies to story structures, outlines, feature drafts, rewrites, edits and other editorial responses delivered to the Editorial Team in ChatGPT or another shared drafting conversation. It makes the boundary between supplied wording and newly written editorial material immediately visible during review.
+
+- **Contributor/source wording — red (`#B74336`):** retain the contributor's words and stylistic character in red, including faithful rearrangement and light copy edits that do not materially rewrite the passage.
+- **New editorial wording — black (`#141414`):** show all wording newly written by ChatGPT in black, including introductions, context, transitions, connective sentences, framing, structural additions and newly composed passages.
+- **Substantive rewrites:** where source material is substantially paraphrased or recast, colour the new wording black. Do not present newly composed wording as contributor-authored merely because it is based on contributor material.
+- **Mixed passages:** apply colour at sentence or phrase level wherever a passage combines retained source wording and new material. Do not colour an entire paragraph red when it contains material additions.
+- **Presentation requirement:** use actual rendered font colour in chat/shared drafts, not just a legend, labels or inline symbols. Add a concise legend where the distinction might otherwise be unclear. If the output format cannot render font colours, use explicit source/new-editorial labels as a fallback and state the limitation.
+- **Coverage:** apply this convention by default whenever the Editorial Team asks for a story draft, feature rewrite, restructuring, editorial revision, paragraph/intro change, or comparison containing both source and new wording, unless the editor explicitly instructs otherwise.
+
+**Strict publishing boundary:** This convention is for editorial review in chat and shared drafts only. It must never be transferred to the public website, live article content, cards, CMS/production markup or the website's visual system. Published copy must read as one coherent finished feature, without colour distinctions or source/new-authorship labels. Staffroom Review's Brick Red brand accent remains a design element only, not a provenance signal. Source authorship and AI involvement continue to be represented through the documented byline, registry and AI/editorial policy, never through font colour.
+
 ## Authorship and AI-use clarification — October 3, 2026
 
 The visible byline is the production gate for article-body authorship:

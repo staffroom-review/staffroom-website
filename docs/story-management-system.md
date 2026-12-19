@@ -387,6 +387,18 @@ The voice is a drafting constraint, not a formula. The verification system must 
 - Long Read with an Editorial byline: do not invent or expand the manuscript; the Editorial Team supplies the human-written text. The voice field may describe the intended editorial treatment but does not authorise AI generation.
 - Human contributor byline: preserve the contributor's voice unless the editor commissions a substantive edit; do not rewrite into a Staffroom voice without editorial instruction.
 
+### Chat-draft colour gate — mandatory
+
+Before sharing a contributor-led story draft, structure, rewrite or editorial revision in chat, check that:
+
+1. Wording retained from the contributor's supplied material is rendered in red (`#B74336`), including faithful rearrangement and light copy edits.
+2. Newly written editorial language is rendered in black (`#141414`), including framing, introductions, transitions, context and connective material.
+3. Substantive paraphrases or rewrites are black; do not attribute newly composed wording visually to the contributor.
+4. Mixed passages use phrase- or sentence-level colour changes so the source wording and additions remain distinguishable.
+5. A concise legend is included where necessary, and actual font colour is used rather than labels alone. If a format cannot render colour, explicitly label source wording and new editorial wording and state the limitation.
+
+**Website boundary:** The red/black distinction is a chat/shared-draft review aid only. Do not transfer it into website article copy, article data, CMS/production markup, cards or the live visual system. Published features must appear as a unified editorial work. Preserve authorship and AI provenance through the Story Registry, byline and applicable policy—not through font colour.
+
 ### Evidence integration gate
 
 Before publication, verify material factual claims and use authentic case studies wherever available. India-centric sections should preferentially use Indian primary/official sources, documented Indian schools/programmes and Indian research. International sections should use relevant international sources and cases. Source material should be integrated into the narrative and attributed where necessary rather than appended as a defensive disclaimer.
