@@ -210,6 +210,27 @@ The editorial team supplies the architecture, contextual framing and connective 
 
 For chat/shared drafts, the existing red/black convention remains mandatory: retained contributor wording in red; newly written editorial wording and substantive rewrites in black. This convention is for review only and must never appear in published article copy.
 
+### Website presentation and contributor attribution — specific to this feature format
+
+Use the following website presentation only when a feature is **narrative-led feature reportage developed by the Staffroom Review Editorial Team from a contributor's lived experience**. It is not a universal article template or a default for every story that mentions a teacher or other contributor.
+
+Present the feature in this order:
+
+1. **Headline**
+2. **Byline:** “By Staffroom Review”.
+3. **Contributor-identifying standfirst/dek:** name the contributor and their professional role, then briefly introduce the experience at the centre of the feature. For example: “Ananya Sharma, a primary school teacher, recalls an experience that changed how she understood the relationship between learning and everyday life.” Do not add a second “Based on the experiences shared by…” line; it repeats the attribution already made here.
+4. **Main feature image:** a relevant photograph or editorial illustration.
+5. **Full article body:** the complete narrative-led feature.
+6. **About the Contributor:** a separate, understated profile containing the contributor's photograph, full name, professional designation and a short biography (normally around 40–60 words). The biography should add concise professional or personal context relevant to the contributor, not repeat the standfirst or retell the article. Use a photograph and biographical details only with the contributor's approval and appropriate permission.
+
+The standfirst is introductory display copy, not the first body paragraph. The article body must still follow the mandatory opening rule above and begin with a universal, insightful reflection relevant to the experience.
+
+The contributor is credited as the source of the experience, not given an author byline when the Editorial Team has substantially written and shaped the feature. “By Staffroom Review” identifies the publication's editorial authorship. Do not add a routine end-of-article editorial note or a second “based on” credit for this format.
+
+Editorial review and final publication approval remain mandatory, but they are production controls rather than an additional public credit. The Editorial Team records its final editorial approval before publication; the contributor must be given the final article to check the accuracy and fair representation of their experience, and must approve the agreed contributor biography and photograph. Record these approvals in the story's internal production record. The absence of a public editorial note does not remove either approval requirement.
+
+**Format boundary:** Do not apply this presentation automatically to interviews or Q&As, first-person essays, conventional profiles, reported news, practical guides, visual stories or other article types. For example, **Spotlight** is an interview-format product: retain its interview structure and appropriate interviewer/interviewee identification rather than inserting this standfirst/profile sequence by default. A contributor profile or photograph may be used in another format only when that format's own editorial design calls for it.
+
 ### Reflection, language and conclusion
 
 Reflection should arise from the events and choices in the story. It may explain why the experience mattered, how it influenced the educator's subsequent practice or what it reveals about teaching and human relationships. Do not turn the feature into a list of lessons, advice or motivational messages for other teachers.
