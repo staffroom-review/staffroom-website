@@ -418,6 +418,25 @@ Treat the contributor's account as a primary source for their experience, not as
 
 Edit for narrative progression, clarity and concision while preserving the contributor's individual voice. Remove repeated questionnaire points, generic motivational language, over-explanation and unnecessary jargon. The reflection and conclusion must emerge from the events; do not convert the feature into a list of lessons or advice.
 
+### Feature-reportage website presentation and approval gate — December 21, 2026
+
+Apply this public presentation only when the story is being produced as **narrative-led feature reportage from a contributor's lived experience** and the Staffroom Review Editorial Team is substantially writing and shaping the article. Do not assign it to every article, every teacher story or every contributor-supplied item.
+
+The published page follows this sequence:
+
+1. Headline.
+2. Byline: **By Staffroom Review**.
+3. A short contributor-identifying standfirst naming the person and professional role, with a concise introduction to the experience. Do not add a second “Based on…” attribution line.
+4. A relevant feature photograph or editorial illustration.
+5. The complete article body. The standfirst is display copy; the body itself must still begin with the required universal, insightful reflection.
+6. An **About the Contributor** panel with a contributor-approved portrait, full name, professional designation and a short (normally 40–60-word) biography. The bio adds relevant context and does not repeat the standfirst or article.
+
+Do not add a routine editorial note at the end of the published article. The “By Staffroom Review” byline identifies editorial authorship; the contributor is acknowledged in the standfirst and profile, not represented as the author of a manuscript substantially written by the Editorial Team.
+
+Before publication, the Editorial Team must complete and record its editorial review and final approval. The contributor must review the final article for accuracy and fair representation and approve the contributor bio and photograph. Keep these approvals in the internal production record; do not add a public end-note merely to announce them. A public byline is not a substitute for the internal approval checks.
+
+**Do not use this page sequence for other formats.** In particular, **Spotlight** remains an interview-format product and should use its interview/Q&A structure and appropriate interviewer/interviewee identification. Do not automatically add the narrative-feature standfirst, article-image placement or “About the Contributor” panel to Spotlight. First-person essays, conventional profiles, news, practical guides and other formats retain their own presentation conventions.
+
 The mandatory chat-draft red/black convention below applies to every shared draft and remains separate from published article styling.
 
 ### Chat-draft colour gate — mandatory
