@@ -241,6 +241,18 @@ The previous bottom-of-article provenance/disclaimer blocks are removed from the
 
 **Current live checkpoint:** Homepage Section 3 — “Recommended for teachers” — has now been completed as one atomic content release. Every visible story card in the section has a canonical article route and a complete Staffroom-generated body, with human-written content remaining the only explicit exception. Stop here for live editorial approval of the complete Section 3 release before beginning Section 4.
 
+## Chronological authorial-voice rotation — December 21, 2026
+
+The six authorial voices are now allocated in a chronological rotation for new full-length stories covered by the system. The canonical assignment ledger is `docs/authorial-voice-rotation.md`; do not infer the next voice from subject fit, publication order or an unapproved headline.
+
+Initial allocations:
+1. Voice 1 — The Quiet Observer: Enterprise Showcase (working descriptor; final title pending explicit approval).
+2. Voice 2 — The Systems Mapper: Child labour query (working descriptor; final title pending explicit approval).
+
+The next assignment is Voice 3 — The Human Portraitist. Continue through Voices 4, 5 and 6, then return to Voice 1. Existing historical assignments are not retroactively changed. For human contributors, the assigned voice guides editorial structure and emphasis but does not replace the contributor's individual vocabulary, syntax or linguistic idiosyncrasies.
+
+**Approval boundary:** Do not replace either working descriptor with a proposed headline, final title, slug or public-facing metadata until the editor explicitly approves the title.
+
 ## Story Management & Verification System — implementation checkpoint
 
 The story-management phase has now been implemented as a reusable editorial system rather than a one-off document set.
