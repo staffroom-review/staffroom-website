@@ -206,7 +206,7 @@ Represent relevant perspectives fairly. Protect children and other vulnerable or
 
 Preserve the contributor's distinctive vocabulary, characteristic expressions, sentence rhythms, syntax and way of interpreting events. Retain original phrases where they are clear, authentic and revealing. Improve grammar, precision, flow, transitions and structure, but do not replace individual language with generic professional or AI-sounding prose.
 
-The editorial team supplies the architecture, contextual framing and connective writing; the contributor's voice should remain recognisable within that structure. For stories included in the chronological six-voice rotation, the allocated voice acts as an editorial lens for structure, emphasis, pacing and narrative distance—not as an imitation or replacement for the contributor's individual voice. Preserve the contributor's vocabulary, syntax, characteristic expressions and linguistic idiosyncrasies. The rotation order and current assignments are maintained in `docs/authorial-voice-rotation.md`.
+The editorial team supplies the architecture, contextual framing and connective writing; the contributor's voice should remain recognisable within that structure. The editor selects one of the six authorial voices at the point of writing each final article. Do not pre-assign a voice during intake, research, planning, outlining or preliminary preparation. The selected voice guides structure, emphasis, pacing and narrative distance without replacing the contributor's individual voice. Record the selection and story-specific variation choices in `docs/authorial-voice-assignment.md` and the Story Registry at the final-article stage.
 
 For chat/shared drafts, the existing red/black convention remains mandatory: retained contributor wording in red; newly written editorial wording and substantive rewrites in black. This convention is for review only and must never appear in published article copy.
 
@@ -281,18 +281,18 @@ Staffroom Review stories must not default to one recognisable house cadence. The
 - **Avoid:** contrarianism for its own sake, false binaries, rhetorical repetition, “what if everything we know is wrong?” openings.
 
 ### Voice selection and variation rules
-1. For every new full-length story covered by the six-voice rotation, assign the next voice in chronological order using `docs/authorial-voice-rotation.md`. The sequence is Voice 1 → Voice 2 → Voice 3 → Voice 4 → Voice 5 → Voice 6, then repeats. Do not select, skip or repeat a voice early based on subject fit.
-2. Append the assignment to the rotation ledger before substantive drafting and record the primary voice in the Story Registry when the story record exists. The ledger, not publication order or headline order, determines the next allocation.
-3. Assign at least two story-specific **variation choices**: opening mode, narrative distance, evidence placement, sentence rhythm, use of subheads, scene-to-analysis ratio, ending mode or use of a recurring motif.
-4. The allocated voice is an editorial lens, not an author identity or a template. It may guide structure, emphasis, pacing, narrative distance and evidence placement, but must not flatten the contributor's individual voice.
-5. For human-contributor stories, preserve the contributor's vocabulary, syntax, characteristic expressions and linguistic idiosyncrasies. Do not imitate a voice so heavily that the person becomes indistinguishable from other contributors.
-6. Two adjacent stories in the same homepage section should normally use different voices; the chronological rotation ordinarily provides this distinction.
-7. A voice may recur only when the six-position cycle returns to it, unless the editor explicitly approves an exception recorded in the ledger.
-8. Never use a voice's usual tendencies to force a repeated opening device, paragraph rhythm, subhead pattern, evidence placement or closing move. A contributor-led lived-experience feature must still begin with a universal, insightful reflection and establish context before the incident.
-9. A voice is successful only if the story has a distinct writerly intelligence without becoming predictable or structurally interchangeable with another draft.
-10. Authenticity takes priority over stylistic effect: never invent a scene, quote, case study, statistic, study result or first-hand experience to make a voice feel more distinctive.
-11. India-centric stories should preferentially use verified Indian cases, datasets, studies and institutional evidence. World/International stories should use relevant international evidence and cases. Comparative stories should make the geography explicit.
-12. Evidence should be integrated naturally: identify the source and what it actually establishes, then return to the story. Do not bolt a research paragraph onto an otherwise unrelated narrative.
+
+1. The editor selects one of the six voices when writing the final article. Do not assign a voice during intake, commissioning, research, planning, outlining or preliminary drafting. There is no chronological rotation or automatic next voice.
+2. At the final-article stage, record the selection in `docs/authorial-voice-assignment.md` and the Story Registry. Until then, leave the `authorialVoice` field blank.
+3. Record at least two story-specific **variation choices**: opening mode, narrative distance, evidence placement, sentence rhythm, use of subheads, scene-to-analysis ratio or ending mode.
+4. The selected voice is an editorial lens, not an author identity or template. It must not flatten the contributor's individual voice.
+5. Preserve human contributors' vocabulary, syntax, characteristic expressions and linguistic idiosyncrasies.
+6. Review the two nearest published stories for possible collisions in opening, rhythm, evidence placement, subheads and ending. This is a check against formula, not a rotation rule.
+7. Any of the six voices may be selected again when appropriate. Avoid predictable cadence through story-specific variation rather than a mandatory sequence.
+8. Never use a voice's usual tendencies to force a repeated device. Contributor-led lived-experience features must still begin with a universal, insightful reflection and establish context before the incident.
+9. Authenticity takes priority over stylistic effect: never invent scenes, quotes, case studies, statistics or first-hand experience.
+10. India-centric stories should preferentially use verified Indian cases and evidence; international stories should use relevant international evidence.
+
 
 ## Body structure
 
@@ -453,7 +453,7 @@ hold can sit alongside this as a controlled publication state.
 
 ### Required writing pass for every full-length story
 
-Before drafting, record the story's authorial voice and two variation choices. Then run the Story Intake & Verification check and gather the strongest available primary sources. Draft from verified material outward, allowing the voice to shape selection, sequence and emphasis rather than inventing material. After drafting, perform a voice-collision check against the two nearest published stories: compare opening, rhythm, evidence placement, subheads and ending. Rewrite if the stories feel formulaically related.
+Complete the Story Intake & Verification check and gather the strongest available primary sources before writing the final article. At the point of final-article writing, the editor selects the voice and records it with at least two story-specific variation choices in the assignment record and Story Registry. Draft from verified material outward. After drafting, perform a voice-collision check against the two nearest published stories; this is a check against formula, not a rotation rule.
 
 Case-study rule: use authentic, attributable case studies wherever a story benefits from one. A case study may be a documented school, teacher, programme, research project, classroom observation or institutional decision. Never create composite or illustrative cases and present them as real. If no suitable verified case exists, write around the verified evidence rather than fabricating one.
 
