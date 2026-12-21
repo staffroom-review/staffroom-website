@@ -379,7 +379,17 @@ For each full-length story, record:
 - the key verified sources/case studies used
 - geography of evidence where relevant (India, international or comparative)
 
+For new stories covered by the six-voice system, the next `authorialVoice` must be taken from the chronological sequence in `docs/authorial-voice-rotation.md`. Append the assignment before substantive drafting. Do not select a voice by subject fit, skip a position or reuse a voice early. The rotation ledger is the source of truth for assignment order; the Story Registry records the corresponding voice on the story record.
+
+The allocated voice is an editorial lens, not an author identity. For human-contributor stories, preserve the contributor's vocabulary, syntax, characteristic expressions and linguistic idiosyncrasies; the allocated voice must not replace or homogenise the contributor's style.
+
 The voice is a drafting constraint, not a formula. The verification system must still prevent invented scenes, quotes, studies, statistics or composite case studies being presented as real.
+
+### Current rotation checkpoint
+
+The chronological assignments and provisional story descriptors are maintained in `docs/authorial-voice-rotation.md`. The first two positions are allocated to Enterprise Showcase (Voice 1 — The Quiet Observer) and Child labour query (Voice 2 — The Systems Mapper). Both final article titles remain pending explicit editorial approval. The next new assignment is Voice 3 — The Human Portraitist.
+
+Working descriptors are for internal tracking only. Do not treat them as approved headlines, deks, slugs or final Story Registry titles. Update final-title fields and article metadata only after explicit editorial approval.
 
 ### Byline and voice gate
 
