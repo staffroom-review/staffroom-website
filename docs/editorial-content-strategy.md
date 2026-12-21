@@ -17,6 +17,8 @@ The survey focused on established education publishers with strong educator audi
 - EdSurge — human-centred reporting, narrative essays, commentary, research and educator voices.
 - The Hechinger Report — research/data-driven education reporting with classroom and campus reporting.
 - The Ken — the closest Indian editorial benchmark for narrative discipline and long-form depth; it is a style/reading-rhythm reference, not a content-model authority for Staffroom Review.
+- The Guardian's Teacher Network — a useful precedent for inviting teachers to contribute memorable classroom experiences and for editing contributor-led stories with the writer.
+- Nieman Storyboard — a craft reference for narrative nonfiction, especially the reporting required for scenes, the judicious balance between scene and summary, and the distinction between reported detail and invented detail.
 
 ## What the benchmark shows
 
@@ -118,15 +120,15 @@ Default target:
 
 ## Story opening standard
 
-The first paragraphs should create immediate relevance without turning every story into the same formula.
+The first paragraphs should create immediate relevance without turning every story into the same formula. Opening choice is format-dependent. The options below apply to the wider story mix; **contributor-led lived-experience features must follow the mandatory opening rule in the Narrative-led Feature Reportage section immediately below.**
 
-Preferred openings:
-- a specific scene
+For other formats, suitable openings may include:
 - a consequential observation
 - a revealing human moment
 - a sharply framed problem
 - a surprising fact followed by context
 - a direct statement of the central question
+- a specific scene, where the format and available reporting support it
 
 Avoid:
 - generic education clichés
@@ -135,7 +137,90 @@ Avoid:
 - SEO-first keyword stuffing
 - unsupported sweeping claims
 
-EdSurge explicitly describes its editorial approach as human-centred, narrative and designed to move beyond "what happened" toward why it matters. https://www.edsurge.com/about-edsurge
+EdSurge describes an editorial approach that is human-centred and narrative, moving beyond what happened towards why it matters. https://www.edsurge.com/about-edsurge
+
+## Narrative-led Feature Reportage — contributor-led lived-experience features
+
+### Editorial purpose
+
+The preferred treatment for educator-submitted lived-experience features is **narrative-led feature reportage**: a human-centred story with the narrative progression of storytelling, the context and factual discipline of reportage, and the distinctive voice of the contributor.
+
+The article should not read like a transcript of questionnaire answers, a chronological testimonial, a general essay about education or an instructional article. The editorial team identifies the strongest narrative thread, gives the experience a coherent shape and uses it to illuminate a wider human or educational idea.
+
+The experience remains the centre of the article. Context, evidence and reflection should deepen the story rather than displace it. The aim is not to make every educator sound like the same writer, but to give each individual experience its strongest credible narrative form.
+
+### Opening and context — mandatory house rule
+
+Every contributor-led lived-experience feature must begin with a **universal, insightful reflection** that is relevant to the particular experience. The opening should introduce the larger human, social or educational idea before the article moves into the specific event.
+
+After the opening reflection:
+1. Establish the context: the relevant setting, circumstances, people and purpose of the experience.
+2. Introduce the particular activity, encounter, decision or development.
+3. Bring the defining incident or moment into the narrative only after readers understand the context.
+
+Do not open this feature type with the incident itself, dialogue, a dramatic scene, a contributor biography, a rhetorical question or a generic statement about the importance of education. Do not use a vague inspirational statement as a substitute for an actual insight. The opening reflection must arise from the subject of the story and give readers a meaningful way into it.
+
+This is a firm opening requirement for this feature type, not a requirement that every Staffroom Review format use the same opening. Interviews, Q&As, first-person essays, analysis, practical guides, news and other formats retain their own appropriate conventions.
+
+### Point of view
+
+Write the main narrative in **third person**. The feature should be editorially shaped rather than presented as the contributor's first-person questionnaire response.
+
+Use the contributor's name, role or a natural reference to the educator where needed, but vary sentence construction so that successive paragraphs do not begin mechanically with the person's name, "she", "he" or "the teacher". Let the experience, the other people involved, the choices and the wider idea carry the narrative.
+
+Avoid overusing "I" and repeated first-person formulations such as "I wanted", "I realised", "I believe" and "I encouraged". Convert the substance into attributed third-person narration where this preserves meaning and accuracy. Retain a small number of direct quotations where the contributor's exact expression is distinctive and valuable. Do not paraphrase a personal belief as an independently established fact.
+
+This rule applies to contributor-led feature reportage; it does not override an expressly commissioned first-person essay, interview or Q&A.
+
+### Flexible narrative progression
+
+Use the following as a planning framework, not a fixed paragraph template:
+
+1. **Universal reflection:** the larger idea that makes the experience relevant beyond the individual.
+2. **Context:** where and under what circumstances the experience arose, who was involved and what was at stake.
+3. **Development:** the educator's choices, actions and the responses of others.
+4. **Defining moment:** the interaction, observation, complication or change that gives this particular story its identity.
+5. **Wider development:** consequences, subsequent events, other relevant perspectives or the way the experience travelled beyond its original setting.
+6. **Reflection:** what the experience revealed or changed for the educator, grounded in what actually happened.
+7. **Considered ending:** a final insight that grows naturally from the narrative and leaves the reader with something to think about.
+
+Not every story needs a dramatic turning point, conflict or neat resolution. A gradual change, a small interaction or an ordinary decision may carry the story. Rearrange, combine or omit stages when the material calls for it. Every paragraph must advance the narrative, add necessary context, introduce a relevant perspective or deepen the reader's understanding; it should not repeat an idea already made.
+
+### Storytelling and scene selection
+
+Use specific actions, choices, interactions and details to make the experience tangible. Give narrative space to moments that genuinely move the story forward. Use a scene when the source material provides enough reliable detail; use summary when it does not or when a scene would slow the article without adding meaning.
+
+Do not invent or embellish dialogue, gestures, setting, sensory detail, chronology, emotional states, motives or access to a person's thoughts. A scene may be reconstructed only from information the contributor supplied or details that have been separately checked with an appropriate source. Where exact wording is uncertain, paraphrase and attribute rather than manufacture a quotation. Restraint is preferable to false vividness.
+
+The story need not be dramatic or sentimental. Let the actions and their consequences carry emotional weight. Avoid praise-heavy descriptions, manufactured tension and exaggerated claims about transformation.
+
+### Reportage, context and factual discipline
+
+The contributor's account is a primary source for their own experience, but it should not automatically be described as independently corroborated reporting. Attribute personal recollections and claims accurately. Verify material details such as dates, ages, roles, locations, institutional facts, figures and claims about other people when they are important to the story.
+
+Use additional participants, documents, research or expert perspectives when they materially improve understanding, resolve an important uncertainty or support a wider factual claim. Do not add statistics, research references or expert quotations merely to make a personal story appear more journalistic. Distinguish what was directly experienced, what another person reported, what has been independently checked and what is the contributor's interpretation.
+
+Represent relevant perspectives fairly. Protect children and other vulnerable or identifiable people, and follow the publication's privacy, consent and safeguarding requirements. Do not turn an individual experience into an unsubstantiated allegation against a person, school or organisation.
+
+### Contributor voice and editorial intervention
+
+Preserve the contributor's distinctive vocabulary, characteristic expressions, sentence rhythms, syntax and way of interpreting events. Retain original phrases where they are clear, authentic and revealing. Improve grammar, precision, flow, transitions and structure, but do not replace individual language with generic professional or AI-sounding prose.
+
+The editorial team supplies the architecture, contextual framing and connective writing; the contributor's voice should remain recognisable within that structure. Do not impose one of the six authorial voices as a replacement for a human contributor's voice. The six-voice system may guide Staffroom-generated work, but a human contributor's individual style takes precedence.
+
+For chat/shared drafts, the existing red/black convention remains mandatory: retained contributor wording in red; newly written editorial wording and substantive rewrites in black. This convention is for review only and must never appear in published article copy.
+
+### Reflection, language and conclusion
+
+Reflection should arise from the events and choices in the story. It may explain why the experience mattered, how it influenced the educator's subsequent practice or what it reveals about teaching and human relationships. Do not turn the feature into a list of lessons, advice or motivational messages for other teachers.
+
+Use natural, precise and accessible language. Vary sentence length and paragraph rhythm according to the contributor's voice and the needs of the story. Prefer concrete observations to abstract claims and understatement to sentimentality. Remove repetitive explanations, familiar motivational phrases, generic transitions and unnecessary educational jargon.
+
+The conclusion should bring the central idea into sharper focus, return meaningfully to the opening reflection or leave the reader with an insight that has become clearer through the narrative. It should not simply summarise the article, repeat the opening in new words or introduce a generic statement about changing education or the world.
+
+### Scope and editorial judgement
+
+These guidelines govern contributor-led lived-experience features and should guide similar human-centred features where appropriate. They are not a universal template for all Staffroom Review content. The editor may adapt the balance of narrative, context, reportage and reflection to suit the material, provided the mandatory opening, third-person feature narration, factual integrity and preservation of individual voice are maintained.
 
 ## Six-Voice Authorial System — October 3, 2026
 
@@ -209,14 +294,17 @@ Staffroom Review stories must not default to one recognisable house cadence. The
 
 ## Body structure
 
-Default long-form structure:
+Structure is format-dependent. Do not apply one sequence mechanically to every story.
 
-1. Opening scene / proposition
+For contributor-led lived-experience features, use the narrative progression in **Narrative-led Feature Reportage** above: universal reflection, context, development, defining moment, wider development, grounded reflection and a considered ending. The opening must not be an incident or scene before context has been established.
+
+For other long-form formats, a useful flexible progression may be:
+1. Opening proposition, scene or question appropriate to the format
 2. Context
 3. Development through examples, evidence, voices or scenes
-4. Tension / complication
+4. Complication, counterpoint or deeper explanation where relevant
 5. Broader meaning
-6. Resolution or open question
+6. Resolution, implication or open question
 7. Related reading / next path
 
 Use subheads when they materially improve scanning. Do not turn narrative features into a sequence of generic SEO headings.
@@ -454,6 +542,14 @@ Hechinger reports 250,000+ monthly website views and 50,000+ newsletter subscrib
 ### The Ken
 
 The Ken describes its longform stories as averaging 2,500–3,000 words, with sampled education stories in the 11–16 minute range. Its article pages pair headline/dek/byline/date/read-time with summary bullets, topic metadata, author context and a newsletter/subscription pathway. Staffroom Review should borrow the discipline and reading rhythm, not The Ken's business-news voice. https://the-ken.com/blog/telling-visual-stories-within-stories/ https://the-ken.com/story/hard-selling-was-edtechs-undoing-cuemath-has-the-opposite-problem/ https://the-ken.com/story/reliance-jiofy-edtech-embibe/
+
+### The Guardian — Teacher Network
+
+The Guardian's call for classroom experiences is a useful contributor model: it invites teachers to propose memorable moments, recognises that contributors may need anonymity when discussing pupils, and describes an editorial process in which the idea and draft are developed with the editor. Staffroom Review should take the contributor-centred approach while applying its own third-person, narrative-led feature standard. https://www.theguardian.com/teacher-network/2015/nov/27/teachers-share-your-amazing-classroom-experiences-with-us
+
+### Nieman Storyboard
+
+Nieman Storyboard is a craft reference rather than an education-publication model. Its guidance on reporting and writing scenes emphasises that scenes in nonfiction must be reported, not fabricated, and that precise detail, understatement, pacing and a deliberate balance between scene and summary create narrative force. https://niemanstoryboard.org/2023/04/20/narrative-journalism-reporting-writing-scenes/ https://niemanstoryboard.org/2025/10/03/journalists-on-reporting-and-writing-scenes/
 
 ## Story registry, intake and verification
 
