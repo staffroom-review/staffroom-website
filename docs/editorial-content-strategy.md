@@ -206,7 +206,7 @@ Represent relevant perspectives fairly. Protect children and other vulnerable or
 
 Preserve the contributor's distinctive vocabulary, characteristic expressions, sentence rhythms, syntax and way of interpreting events. Retain original phrases where they are clear, authentic and revealing. Improve grammar, precision, flow, transitions and structure, but do not replace individual language with generic professional or AI-sounding prose.
 
-The editorial team supplies the architecture, contextual framing and connective writing; the contributor's voice should remain recognisable within that structure. Do not impose one of the six authorial voices as a replacement for a human contributor's voice. The six-voice system may guide Staffroom-generated work, but a human contributor's individual style takes precedence.
+The editorial team supplies the architecture, contextual framing and connective writing; the contributor's voice should remain recognisable within that structure. For stories included in the chronological six-voice rotation, the allocated voice acts as an editorial lens for structure, emphasis, pacing and narrative distance—not as an imitation or replacement for the contributor's individual voice. Preserve the contributor's vocabulary, syntax, characteristic expressions and linguistic idiosyncrasies. The rotation order and current assignments are maintained in `docs/authorial-voice-rotation.md`.
 
 For chat/shared drafts, the existing red/black convention remains mandatory: retained contributor wording in red; newly written editorial wording and substantive rewrites in black. This convention is for review only and must never appear in published article copy.
 
@@ -281,16 +281,18 @@ Staffroom Review stories must not default to one recognisable house cadence. The
 - **Avoid:** contrarianism for its own sake, false binaries, rhetorical repetition, “what if everything we know is wrong?” openings.
 
 ### Voice selection and variation rules
-1. Assign one primary voice before drafting and record it in the Story Registry.
-2. Two adjacent stories in the same homepage section should normally use different voices.
-3. The same voice may recur elsewhere, but not with the same opening device, paragraph rhythm, subhead pattern, evidence placement or closing move.
-4. Every article must contain at least two **variation choices** selected for that story: opening mode, narrative distance, evidence placement, sentence rhythm, use of subheads, scene-to-analysis ratio, ending mode or use of a recurring motif.
-5. Never begin every story with a classroom scene, a timetable, a question, a statistic or a declarative thesis merely because a voice often permits it.
-6. A voice is successful only if a reader can sense a different writerly intelligence without being able to predict the next paragraph.
-7. If two drafts feel structurally interchangeable after removing their names, rewrite one before publication.
-8. Authenticity takes priority over voice: never invent a scene, quote, case study, statistic, study result or first-hand experience to make a voice feel more distinctive.
-9. India-centric stories should preferentially use verified Indian cases, datasets, studies and institutional evidence. World/International stories should use relevant international evidence and cases. Comparative stories should make the geography explicit.
-10. Evidence should disappear into the prose naturally: identify the source and what it actually establishes, then return to the story. Do not bolt a research paragraph onto an otherwise unrelated narrative.
+1. For every new full-length story covered by the six-voice rotation, assign the next voice in chronological order using `docs/authorial-voice-rotation.md`. The sequence is Voice 1 → Voice 2 → Voice 3 → Voice 4 → Voice 5 → Voice 6, then repeats. Do not select, skip or repeat a voice early based on subject fit.
+2. Append the assignment to the rotation ledger before substantive drafting and record the primary voice in the Story Registry when the story record exists. The ledger, not publication order or headline order, determines the next allocation.
+3. Assign at least two story-specific **variation choices**: opening mode, narrative distance, evidence placement, sentence rhythm, use of subheads, scene-to-analysis ratio, ending mode or use of a recurring motif.
+4. The allocated voice is an editorial lens, not an author identity or a template. It may guide structure, emphasis, pacing, narrative distance and evidence placement, but must not flatten the contributor's individual voice.
+5. For human-contributor stories, preserve the contributor's vocabulary, syntax, characteristic expressions and linguistic idiosyncrasies. Do not imitate a voice so heavily that the person becomes indistinguishable from other contributors.
+6. Two adjacent stories in the same homepage section should normally use different voices; the chronological rotation ordinarily provides this distinction.
+7. A voice may recur only when the six-position cycle returns to it, unless the editor explicitly approves an exception recorded in the ledger.
+8. Never use a voice's usual tendencies to force a repeated opening device, paragraph rhythm, subhead pattern, evidence placement or closing move. A contributor-led lived-experience feature must still begin with a universal, insightful reflection and establish context before the incident.
+9. A voice is successful only if the story has a distinct writerly intelligence without becoming predictable or structurally interchangeable with another draft.
+10. Authenticity takes priority over stylistic effect: never invent a scene, quote, case study, statistic, study result or first-hand experience to make a voice feel more distinctive.
+11. India-centric stories should preferentially use verified Indian cases, datasets, studies and institutional evidence. World/International stories should use relevant international evidence and cases. Comparative stories should make the geography explicit.
+12. Evidence should be integrated naturally: identify the source and what it actually establishes, then return to the story. Do not bolt a research paragraph onto an otherwise unrelated narrative.
 
 ## Body structure
 
