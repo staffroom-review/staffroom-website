@@ -28,8 +28,8 @@ Protected Staffroom story content is kept in content-base.md and must not be del
 ## Content and editorial authorities
 
 - docs/editorial-content-strategy.md — authoritative story-format, headline/dek, length-band, authorship, SEO, linking, imagery, engagement and editorial-status rules; includes the Narrative-led Feature Reportage house style and chronological six-voice assignment rules.
-- docs/authorial-voice-rotation.md — canonical chronological ledger of authorial-voice assignments, provisional story descriptors, title-approval status and the next voice in the rotation.
-- docs/story-management-system.md — authoritative intake, verification and production workflow; includes the feature-reportage intake and drafting gate, voice-rotation allocation procedure and mandatory chat-draft colour convention.
+- docs/authorial-voice-assignment.md — canonical record of voice selections made by the editor when writing final articles, with working story descriptors and blank Final Title fields pending approval.
+- docs/story-management-system.md — authoritative intake, verification and production workflow; includes the feature-reportage intake and drafting gate, final-article voice-selection procedure and mandatory chat-draft colour convention.
 - docs/newsletter-architecture.md — authoritative newsletter product and dedicated /newsletter page specification.
 - docs/blog-architecture.md — authoritative blog product and dedicated /blog page specification.
 - docs/navbar-architecture.md — authoritative main navigation/page-family roadmap.
