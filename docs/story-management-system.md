@@ -361,7 +361,7 @@ Each Staffroom-generated full-length story must also record two story-specific v
 
 For the Homepage and all later page-family builds, production proceeds one **complete target section/page** at a time. The complete visible story set in the target closure unit is enumerated, intake-verified, expanded, routed, deployed and presented for live editorial verification as one release. No subsequent section/page may be implemented until the preceding target closure unit is explicitly approved. A story appearing in the target section is included even when its primary section or another placement belongs elsewhere.
 
-## Authorial voice as a registry field — October 3, 2026
+## Authorial voice as a registry field — revised December 21, 2026
 
 Authorial voice is part of story production metadata. It is not an author identity and must not be used to imply that a named human wrote a Staffroom-generated article.
 
@@ -379,21 +379,19 @@ For each full-length story, record:
 - the key verified sources/case studies used
 - geography of evidence where relevant (India, international or comparative)
 
-For new stories covered by the six-voice system, the next `authorialVoice` must be taken from the chronological sequence in `docs/authorial-voice-rotation.md`. Append the assignment before substantive drafting. Do not select a voice by subject fit, skip a position or reuse a voice early. The rotation ledger is the source of truth for assignment order; the Story Registry records the corresponding voice on the story record.
+The editor selects the `authorialVoice` at the point of writing the final article. Do not pre-assign a voice during intake, commissioning, research, planning, outlining or preliminary drafting. There is no chronological rotation or automatic next voice. At the final-article stage, record the selected voice in `docs/authorial-voice-assignment.md` and the Story Registry, together with at least two story-specific variation choices. Until then, leave the `authorialVoice` field blank.
 
-The allocated voice is an editorial lens, not an author identity. For human-contributor stories, preserve the contributor's vocabulary, syntax, characteristic expressions and linguistic idiosyncrasies; the allocated voice must not replace or homogenise the contributor's style.
+The selected voice is an editorial lens, not an author identity. For human-contributor stories, preserve the contributor's vocabulary, syntax, characteristic expressions and linguistic idiosyncrasies; the selected voice must not replace or homogenise the contributor's style.
 
 The voice is a drafting constraint, not a formula. The verification system must still prevent invented scenes, quotes, studies, statistics or composite case studies being presented as real.
 
-### Current rotation checkpoint
+### Current authorial-voice checkpoint
 
-The chronological assignments and provisional story descriptors are maintained in `docs/authorial-voice-rotation.md`. The first two positions are allocated to Enterprise Showcase (Voice 1 — The Quiet Observer) and Child labour query (Voice 2 — The Systems Mapper). Both final article titles remain pending explicit editorial approval. The next new assignment is Voice 3 — The Human Portraitist.
-
-Working descriptors are for internal tracking only. Do not treat them as approved headlines, deks, slugs or final Story Registry titles. Update final-title fields and article metadata only after explicit editorial approval.
+The current working descriptors, blank voice fields and blank Final Title fields are maintained in `docs/authorial-voice-assignment.md`. Enterprise Showcase and Child labour query have no pre-assigned authorial voice; the editor will select a voice when writing each final article. Working descriptors are for internal tracking only. Fill Final Title fields and update public-facing metadata only after explicit editorial approval.
 
 ### Byline and voice gate
 
-- Staffroom Review/no visible byline: assign a voice and allow AI-assisted drafting within the documented format.
+- Staffroom Review/no visible byline: the editor selects a voice when writing the final article; leave the voice field blank during intake and preliminary preparation. Allow AI-assisted drafting within the documented format.
 - Long Read with an Editorial byline: do not invent or expand the manuscript; the Editorial Team supplies the human-written text. The voice field may describe the intended editorial treatment but does not authorise AI generation.
 - Human contributor byline: preserve the contributor's vocabulary, characteristic expressions, syntax, sentence rhythms and way of interpreting events unless the editor commissions a substantive edit. Do not rewrite the contributor into a generic Staffroom voice.
 - For contributor-led lived-experience features, the main narrative must be in third person. Do not reproduce the questionnaire's first-person answer format or overuse "I" formulations. Retain distinctive original wording selectively, including in direct quotations where appropriate. This feature rule does not override an expressly commissioned first-person essay or interview/Q&A format.
