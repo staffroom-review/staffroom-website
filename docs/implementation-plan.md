@@ -233,7 +233,7 @@ A fresh Git commit has been pushed to re-trigger the connected Vercel production
 
 ## Authorial voice + evidence integration checkpoint — October 3, 2026
 
-The article-production workflow now uses six distinct authorial voices defined in `docs/editorial-content-strategy.md`. Each story receives one voice plus story-specific variation choices before drafting. Voices are deliberately non-formulaic: repeated openings, rhythms, subhead patterns and endings are prohibited.
+The article-production workflow uses six distinct authorial voices defined in `docs/editorial-content-strategy.md`. The editor selects one voice when writing the final article and records at least two story-specific variation choices at that stage. No voice is pre-assigned during intake or preliminary preparation. Voices are deliberately non-formulaic: repeated openings, rhythms, subhead patterns and endings are prohibited.
 
 Full-length homepage production also now requires authentic, attributable evidence and case studies wherever suitable. India-centric sections should preferentially use verified Indian studies, official data, documented schools/programmes and reported cases. International sections should use relevant international evidence and cases. Research and case material must be integrated into the narrative rather than added as generic evidence paragraphs.
 
@@ -241,17 +241,13 @@ The previous bottom-of-article provenance/disclaimer blocks are removed from the
 
 **Current live checkpoint:** Homepage Section 3 — “Recommended for teachers” — has now been completed as one atomic content release. Every visible story card in the section has a canonical article route and a complete Staffroom-generated body, with human-written content remaining the only explicit exception. Stop here for live editorial approval of the complete Section 3 release before beginning Section 4.
 
-## Chronological authorial-voice rotation — December 21, 2026
+## Authorial-voice selection at final-article writing — December 21, 2026
 
-The six authorial voices are now allocated in a chronological rotation for new full-length stories covered by the system. The canonical assignment ledger is `docs/authorial-voice-rotation.md`; do not infer the next voice from subject fit, publication order or an unapproved headline.
+The editor selects one of the six authorial voices when writing each final article. No voice is pre-assigned during intake, research, planning, outlining or preliminary drafting. There is no chronological rotation or automatic next voice.
 
-Initial allocations:
-1. Voice 1 — The Quiet Observer: Enterprise Showcase (working descriptor; final title pending explicit approval).
-2. Voice 2 — The Systems Mapper: Child labour query (working descriptor; final title pending explicit approval).
+The current working descriptors, unassigned voice fields and blank Final Title fields are maintained in `docs/authorial-voice-assignment.md`. Enterprise Showcase and Child labour query have no pre-assigned voice. Historical voice metadata for completed stories is not changed by this instruction.
 
-The next assignment is Voice 3 — The Human Portraitist. Continue through Voices 4, 5 and 6, then return to Voice 1. Existing historical assignments are not retroactively changed. For human contributors, the assigned voice guides editorial structure and emphasis but does not replace the contributor's individual vocabulary, syntax or linguistic idiosyncrasies.
-
-**Approval boundary:** Do not replace either working descriptor with a proposed headline, final title, slug or public-facing metadata until the editor explicitly approves the title.
+**Approval boundary:** Keep the Final Title field blank until the editor explicitly approves the final title. Do not replace a working descriptor with a proposed headline, slug or public-facing metadata before approval.
 
 ## Story Management & Verification System — implementation checkpoint
 
