@@ -385,7 +385,32 @@ The voice is a drafting constraint, not a formula. The verification system must 
 
 - Staffroom Review/no visible byline: assign a voice and allow AI-assisted drafting within the documented format.
 - Long Read with an Editorial byline: do not invent or expand the manuscript; the Editorial Team supplies the human-written text. The voice field may describe the intended editorial treatment but does not authorise AI generation.
-- Human contributor byline: preserve the contributor's voice unless the editor commissions a substantive edit; do not rewrite into a Staffroom voice without editorial instruction.
+- Human contributor byline: preserve the contributor's vocabulary, characteristic expressions, syntax, sentence rhythms and way of interpreting events unless the editor commissions a substantive edit. Do not rewrite the contributor into a generic Staffroom voice.
+- For contributor-led lived-experience features, the main narrative must be in third person. Do not reproduce the questionnaire's first-person answer format or overuse "I" formulations. Retain distinctive original wording selectively, including in direct quotations where appropriate. This feature rule does not override an expressly commissioned first-person essay or interview/Q&A format.
+
+### Feature-reportage intake and drafting gate
+
+When a human contributor's lived experience is being developed as a narrative-led feature, the editor must identify the story's strongest angle before drafting. Do not treat the questionnaire as a paragraph-by-paragraph outline.
+
+Capture or clarify, using the supplied responses and no more than the necessary follow-up:
+- the larger human or educational idea that makes the experience relevant beyond the contributor;
+- the setting, circumstances, purpose and people involved;
+- the sequence of the experience and the educator's choices or actions;
+- the defining interaction, observation, complication or change;
+- the responses and consequences, including developments beyond the original classroom or setting;
+- exact wording where a quotation is important, and whether it is remembered, recorded or independently confirmed;
+- material facts that need checking, other relevant perspectives and any limits on what can be established;
+- the educator's subsequent reflection, expressed in their own distinctive language.
+
+Before drafting, sketch a flexible narrative arc: universal reflection → context → development → defining moment → wider development → grounded reflection → considered ending. Adapt the sequence to the material; do not force a dramatic incident, conflict or neat resolution.
+
+Draft the feature in third person and begin with a universal, insightful reflection relevant to the experience. Establish the context before introducing the specific incident. Build scenes only from details supplied by the contributor or separately verified; where detail is incomplete, use accurate summary rather than invented dialogue, atmosphere, gestures, chronology, emotions or interior thoughts.
+
+Treat the contributor's account as a primary source for their experience, not as automatic independent corroboration. Verify material factual claims proportionately, distinguish recollection from independently checked information, and add external sources or other perspectives only when they materially improve accuracy or understanding. Do not add statistics or research merely as decoration.
+
+Edit for narrative progression, clarity and concision while preserving the contributor's individual voice. Remove repeated questionnaire points, generic motivational language, over-explanation and unnecessary jargon. The reflection and conclusion must emerge from the events; do not convert the feature into a list of lessons or advice.
+
+The mandatory chat-draft red/black convention below applies to every shared draft and remains separate from published article styling.
 
 ### Chat-draft colour gate — mandatory
 
@@ -412,7 +437,9 @@ The Story Management System now treats three checks as mandatory publication met
 Maintain a week-scoped record of the underlying evidence sources used by published/updated stories. Do not use the same underlying source twice within the same editorial week, even if the source is linked through different URLs. Record the source identity, story ID, date used and geography.
 
 ### 2. Page-level opening ledger
-For every page section, record the opening mechanism of each live story (for example: observed scene, historical moment, direct proposition, data point, dialogue, object, consequence, reported action). The first paragraph and first two sentences must be compared with other stories in that section. Adjacent stories must not share the same opening construction.
+For every page section, record the opening mechanism of each live story (for example: universal reflection, contextual proposition, observed scene, historical moment, data point, dialogue, object, consequence or reported action). The first paragraph and first two sentences must be compared with other stories in that section. Adjacent stories must not share the same opening construction.
+
+For contributor-led lived-experience features, the opening mechanism is a universal, insightful reflection relevant to the experience. The article must then establish context before introducing the specific incident. Do not use an incident-first or scene-first opening for this feature type. This requirement does not force the same opening on interviews, first-person essays, analysis, practical guides or other distinct formats.
 
 ### 3. Route completeness
 A story is not a live card merely because it exists in the registry. A live story card requires:
