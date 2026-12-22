@@ -414,7 +414,18 @@ Before drafting, sketch a flexible narrative arc: universal reflection → conte
 
 Draft the feature in third person and begin with a universal, insightful reflection relevant to the experience. Establish the context before introducing the specific incident. Build scenes only from details supplied by the contributor or separately verified; where detail is incomplete, use accurate summary rather than invented dialogue, atmosphere, gestures, chronology, emotions or interior thoughts.
 
-**Direct quotations — hard rule:** Use standard journalistic quotation conventions. Enclose every direct quotation from a teacher, counsellor, administrator or other source in double quotation marks and attribute it clearly to the speaker. Quote only exact wording available in a reliable form, such as a recording, written response, message or wording confirmed by the speaker; do not silently rewrite quoted words. When exact wording is unavailable, or when a contributor is recounting another person's message without supplying its verified wording, use attributed indirect speech without quotation marks. Never convert paraphrase, recollection, approximation or editorially composed language into a direct quotation, and never invent dialogue. Apply this rule to all formats that use quotations; retain the established Q&A structure for interview formats.
+**Direct quotations and attribution — hard rule:** Apply the full house standard in `docs/editorial-content-strategy.md`. Operationally, before sharing or publishing a draft, confirm all of the following:
+
+1. Identify every quoted speaker by full name and relevant professional role on first reference, unless privacy, safeguarding or an unavailable name requires an approved role-based or anonymised identification. Never invent a name.
+2. Attribute every direct quotation clearly and nearby. Use the speaker's surname or an unambiguous pronoun after the first full identification. Do not leave quotations unattributed or make readers search backwards for the speaker.
+3. Enclose exact direct speech in double quotation marks; use single quotation marks only for a quotation within a quotation. Preserve wording exactly. Do not silently correct, polish, combine or materially shorten a quotation.
+4. When exact wording is unavailable, use indirect speech without quotation marks. This includes a contributor's recollection or summary of another person's message; do not present it as a verbatim quotation from that other person.
+5. Identify the source medium when relevant: distinguish an oral interview from a written questionnaire, email, message, recording, document or second-hand recollection. Never imply that written answers were spoken in an interview.
+6. Prefer accurate, neutral attribution verbs such as `said`, `says`, `recalls` and `wrote`. Do not use decorative or judgement-laden verbs unless the context supports them.
+7. Weave selected quotations into the narrative; do not turn a feature into a transcript or a sequence of questionnaire answers. Keep contributor-led feature narration in third person, even when a direct quotation retains first-person wording.
+8. Reattribute immediately when the speaker changes. Preserve context, qualifications and the distinction between a contributor's account and independently verified fact.
+
+These requirements apply to every format that uses quotations. Retain the established question-and-answer structure for Spotlight and other interview formats; quotation rules govern any accompanying narrative.
 
 Treat the contributor's account as a primary source for their experience, not as automatic independent corroboration. Verify material factual claims proportionately, distinguish recollection from independently checked information, and add external sources or other perspectives only when they materially improve accuracy or understanding. Do not add statistics or research merely as decoration.
 
