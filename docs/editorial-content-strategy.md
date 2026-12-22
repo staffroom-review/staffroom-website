@@ -172,6 +172,19 @@ Avoid overusing "I" and repeated first-person formulations such as "I wanted", "
 
 This rule applies to contributor-led feature reportage; it does not override an expressly commissioned first-person essay, interview or Q&A.
 
+### Direct quotations and attribution — hard rule
+
+Apply standard journalistic quotation conventions whenever a teacher, counsellor, administrator or another source is being quoted directly:
+
+- Enclose every direct quotation in **double quotation marks** and attribute it clearly to the person speaking. Integrate the attribution naturally into the sentence or place it immediately before or after the quotation.
+- A direct quotation must reproduce wording that is available in an exact, reliable form: for example, a recorded statement, written response, message or wording explicitly confirmed by the speaker. Preserve the speaker's meaning and characteristic expression; do not silently rewrite a quotation for fluency.
+- Use indirect speech, without quotation marks, when summarising or paraphrasing what someone said, when the exact wording is unavailable, or when the contributor is recounting another person's message without supplying its verified wording.
+- Do not turn a recollection, an approximate phrase, a paraphrase or an editor-written sentence into a direct quotation. Do not invent dialogue to make a scene more vivid.
+- Use quotation marks for a quoted word or phrase only when those exact words were used. Use single quotation marks only for a quotation within a quotation, in keeping with standard journalistic punctuation.
+- Distinguish the contributor's direct quotations from the Editorial Team's third-person narration. Quotations do not remove the requirement for a third-person main narrative in contributor-led feature reportage.
+
+This is a hard rule for all Staffroom Review formats that use direct quotations. Interview/Q&A formats should retain their established question-and-answer structure; this rule governs quotation treatment within any accompanying narrative or reported text.
+
 ### Flexible narrative progression
 
 Use the following as a planning framework, not a fixed paragraph template:
