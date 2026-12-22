@@ -212,7 +212,7 @@ Apply standard journalistic quotation conventions across all Staffroom Review fo
 - Do not turn a feature into a transcript or a sequence of questionnaire answers. Weave quotations into the narrative and provide context before or after them.
 - For contributor-led lived-experience feature reportage, maintain the required third-person main narrative. Direct quotations may preserve the contributor's first-person language, but they do not change the point of view of the surrounding article.
 - Attribute a person's opinions, beliefs, memories and claims as their own. Do not present a contributor's unverified account as an independently established fact.
-- Punctuation must be consistent with this house style: use double quotation marks for direct speech, single quotation marks for a quotation within a quotation, and a comma with ordinary speech tags (for example, “[quotation],” she says; or “She says, “[quotation].””). Keep sentence-ending punctuation inside the closing quotation mark when it belongs to the quoted sentence.
+- Punctuation must be consistent with this house style: use double quotation marks for direct speech and single quotation marks for a quotation within a quotation. Use a comma with ordinary speech tags: `She says, “I wanted every child to understand.”` or `“I wanted every child to understand,” she says.` Keep sentence-ending punctuation inside the closing quotation mark when it belongs to the quoted sentence.
 
 #### Format scope
 
