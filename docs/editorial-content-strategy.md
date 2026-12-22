@@ -172,18 +172,51 @@ Avoid overusing "I" and repeated first-person formulations such as "I wanted", "
 
 This rule applies to contributor-led feature reportage; it does not override an expressly commissioned first-person essay, interview or Q&A.
 
-### Direct quotations and attribution — hard rule
+### Direct quotations, speaker identification and attribution — hard rule
 
-Apply standard journalistic quotation conventions whenever a teacher, counsellor, administrator or another source is being quoted directly:
+Apply standard journalistic quotation conventions across all Staffroom Review formats that use direct speech. Accuracy, source transparency and reader clarity take precedence over stylistic variety.
 
-- Enclose every direct quotation in **double quotation marks** and attribute it clearly to the person speaking. Integrate the attribution naturally into the sentence or place it immediately before or after the quotation.
-- A direct quotation must reproduce wording that is available in an exact, reliable form: for example, a recorded statement, written response, message or wording explicitly confirmed by the speaker. Preserve the speaker's meaning and characteristic expression; do not silently rewrite a quotation for fluency.
-- Use indirect speech, without quotation marks, when summarising or paraphrasing what someone said, when the exact wording is unavailable, or when the contributor is recounting another person's message without supplying its verified wording.
-- Do not turn a recollection, an approximate phrase, a paraphrase or an editor-written sentence into a direct quotation. Do not invent dialogue to make a scene more vivid.
-- Use quotation marks for a quoted word or phrase only when those exact words were used. Use single quotation marks only for a quotation within a quotation, in keeping with standard journalistic punctuation.
-- Distinguish the contributor's direct quotations from the Editorial Team's third-person narration. Quotations do not remove the requirement for a third-person main narrative in contributor-led feature reportage.
+#### Speaker identification
 
-This is a hard rule for all Staffroom Review formats that use direct quotations. Interview/Q&A formats should retain their established question-and-answer structure; this rule governs quotation treatment within any accompanying narrative or reported text.
+1. On first reference, identify a quoted person by **full name and relevant professional designation or role**. Include an institutional affiliation when it materially helps readers understand the person's perspective.
+2. After the first reference, use the surname or an unambiguous pronoun. Do not make readers infer who is speaking from a quotation placed several sentences after the last identification.
+3. If the name has not been supplied or cannot appropriately be published, do not invent one. Use the clearest available role-based identification and flag the missing identification for editorial completion before publication.
+4. Protect children and other vulnerable or private individuals. Use an approved, non-identifying description where appropriate; a full name is not required when privacy or safeguarding requires anonymity.
+
+#### Exact wording and quotation integrity
+
+1. Enclose every direct quotation in **double quotation marks**. Use single quotation marks only for a quotation nested within another quotation.
+2. A direct quotation must reproduce exact wording available in a reliable source: for example, an interview recording, written questionnaire, email, message, voice note, transcript or wording explicitly confirmed by the speaker.
+3. Do not silently rewrite, polish, correct, combine or materially shorten a quotation. Preserve the speaker's wording, meaning and characteristic expression. If the wording is unclear, grammatically problematic or needs substantive editing, paraphrase it accurately in indirect speech instead.
+4. Do not turn a recollection, approximate phrase, paraphrase, summary or editor-written sentence into a direct quotation. Never invent dialogue, reconstruct unrecorded speech or place editorial framing inside quotation marks.
+5. A quotation may be shortened only when the omission does not distort meaning or remove a qualification. Use an ellipsis where its presence is necessary to make the omission clear; do not join separate statements in a way that suggests they were one continuous statement.
+6. A quoted word or short phrase must also be exact. Do not use quotation marks merely to signal emphasis, irony or editorial distance.
+
+#### Attribution and source transparency
+
+1. **Every direct quotation must have clear, nearby attribution.** Use an attribution before or immediately after the quotation, or integrate it into the sentence. Never leave a quotation unattributed or make the reader search backwards to identify its speaker.
+2. Use conventional constructions such as:
+   - [Full name/surname] says, “...”
+   - [Full name/surname] recalls, “...”
+   - “...,” [full name/surname] says.
+   - In a written response to Staffroom Review, [full name/surname] wrote, “...”
+3. Prefer neutral and accurate attribution verbs, principally **said, says, recalls, writes, explained** and **added**. Use a verb only when it accurately describes the circumstances and function of the statement. Avoid decorative or judgement-laden verbs such as *confessed, admitted, insisted, claimed, revealed* or *protested* unless the context genuinely warrants them. Do not use *laughed, smiled* or similar action-based attributions unless the action was observed or otherwise verified and is relevant.
+4. Identify the **source medium** when it affects how readers should understand the quotation. Distinguish an oral interview from a written questionnaire, email, message, recording, public document or second-hand recollection. Do not imply that a written response was spoken in an interview.
+5. When the contributor reports what another person said but the exact words are not available, use attributed indirect speech without quotation marks. A contributor's summary of a message is not a verbatim quotation from the person who sent it.
+6. When a new speaker begins, attribute the new speaker immediately. For long quotations or passages with multiple speakers, keep attribution clear throughout.
+
+#### Direct speech, indirect speech and article structure
+
+- Use direct quotations selectively for distinctive language, personal reflection, revealing observations or statements whose exact wording adds value.
+- Use indirect speech for routine information, summaries, recollections without exact wording and material that needs to be condensed or clarified.
+- Do not turn a feature into a transcript or a sequence of questionnaire answers. Weave quotations into the narrative and provide context before or after them.
+- For contributor-led lived-experience feature reportage, maintain the required third-person main narrative. Direct quotations may preserve the contributor's first-person language, but they do not change the point of view of the surrounding article.
+- Attribute a person's opinions, beliefs, memories and claims as their own. Do not present a contributor's unverified account as an independently established fact.
+- Punctuation must be consistent with this house style: use double quotation marks for direct speech, single quotation marks for a quotation within a quotation, and a comma with ordinary speech tags (for example, “[quotation],” she says; or “She says, “[quotation].””). Keep sentence-ending punctuation inside the closing quotation mark when it belongs to the quoted sentence.
+
+#### Format scope
+
+This is a hard rule for all Staffroom Review formats that use quotations, including features, profiles, reported stories, analysis and opinion. Spotlight and other interview/Q&A formats must retain their established question-and-answer structure and identify the interviewer and interviewee appropriately; this rule governs quotation treatment in any accompanying narrative or reported text. A first-person essay retains its commissioned point of view, while quotations from other people still require exact wording and attribution.
 
 ### Flexible narrative progression
 
